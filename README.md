@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/profile-header-compact.svg">
-  <img src="assets/profile-header.svg" width="100%" alt="Hyunsu Lee — Backend, Infrastructure, Security. Dongguk Univ. · Computer Science / AI">
+  <img src="assets/profile-header.svg" width="100%" alt="Hyunsu Lee — Fullstack Engineer &amp; Infrastructure. Dongguk Univ. · Computer Science / AI">
 </picture>
 
 <p>
