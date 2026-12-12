@@ -3,8 +3,6 @@
   <img src="assets/profile-header.svg" width="100%" alt="Hyunsu Lee — Fullstack Engineer &amp; Infrastructure. Dongguk Univ. · Computer Science / AI">
 </picture>
 
-**OpenTelemetry Contributor**
-
 <p>
   <a href="https://www.testdome.com/certificates/d7ab0ff5c32a4790a2e629f712d21dd4"><img src="assets/testdome-kubernetes.svg" width="338" alt="Kubernetes · TestDome 공개 테스트 상위 10% — 인증서 보기"></a>
   <a href="https://www.testdome.com/certificates/55877dd99e464348bd4021fe88b059d0"><img src="assets/testdome-devops.svg" width="338" alt="DevOps · TestDome 공개 테스트 상위 25% — 인증서 보기"></a>
