@@ -1,3 +1,5 @@
+<img src="assets/taegeukgi.svg" width="180" alt="Waving flag of South Korea">
+
 # Hi! I'm a curious Software engineer.
 
 I'm drawn to what comes after "it works": keeping it running, watching it closely, and finding out exactly why it broke.  
