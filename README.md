@@ -1,4 +1,4 @@
-> Hi! I'm a curious junior developer.
+Hi! I'm a curious junior developer.
 
 I'm drawn to what comes after "it works": keeping it running, watching it closely, and finding out exactly why it broke.  
 Computer Science student at Dongguk University, interested in contributing to CNCF projects.
