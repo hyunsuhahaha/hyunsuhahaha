@@ -1,4 +1,4 @@
-# Hi! I'm a curious junior DevOps engineer.
+# Hi! I'm a curious Software engineer.
 
 I'm drawn to what comes after "it works": keeping it running, watching it closely, and finding out exactly why it broke.  
 Computer Science student at Dongguk University (GPA 4.22/4.5), interested in contributing to CNCF projects.
